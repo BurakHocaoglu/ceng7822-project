@@ -1,0 +1,5 @@
+# v1 is the fixed version (minigrid 3.1.0); v0 is deprecated.
+env_id: MiniGrid-MultiRoom-N4-S5-v1
+pretrain_T: 60
+downstream_max_steps: null
+actions: [0, 1, 2, 5]          # left, right, forward, toggle (doors); null = all 7

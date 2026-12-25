@@ -1,0 +1,13 @@
+n_skills: 4
+lr: 1.0e-4
+eps: 1.0e-3
+lambda_init: 30.0
+buffer_size: 100000
+batch_size: 256
+grad_steps: 50
+stall_window: 3
+stall_threshold: 0.1
+success_frac: 0.5
+ppo:
+  ent_coef: 0.001   # 0.01-0.02 kept the policy near-uniform in week-1 probes
+  normalize_rewards: true

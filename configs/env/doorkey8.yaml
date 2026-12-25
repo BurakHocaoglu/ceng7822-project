@@ -1,0 +1,7 @@
+env_id: MiniGrid-DoorKey-8x8-v0
+pretrain_T: 60
+# The env default (640 steps) makes DoorKey easy: an untrained policy picks up the
+# key in 97% of episodes and reaches the goal in 12%. At 150 steps it reaches the
+# goal in 0.5% (key 67%, door 14%; 200 eval episodes), so ordering skills matters.
+downstream_max_steps: 150
+actions: [0, 1, 2, 3, 5]          # left, right, forward, pickup, toggle

@@ -1,0 +1,329 @@
+{
+ "skills": [
+  "random:z0",
+  "random:z1",
+  "random:z2",
+  "random:z3"
+ ],
+ "env": "fourrooms_fixedstart",
+ "episodes": 60,
+ "can_follow": [
+  [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ ],
+ "can_follow_alone": [
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "has_success": [
+  false,
+  false,
+  false,
+  false
+ ],
+ "gain_after": {
+  "key": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "door": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "goal": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0167,
+    0.0167,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0167,
+    0.0,
+    0.0,
+    0.0
+   ]
+  ]
+ },
+ "gain_alone": {
+  "key": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "door": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "goal": [
+   0.0333,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "runs_after": [
+  [
+   60,
+   60,
+   60,
+   60
+  ],
+  [
+   60,
+   60,
+   60,
+   60
+  ],
+  [
+   60,
+   60,
+   60,
+   60
+  ],
+  [
+   60,
+   60,
+   60,
+   60
+  ]
+ ],
+ "conditional": {
+  "random:z0": {
+   "door|key": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.0,
+    "n_without": 1252
+   },
+   "goal|key": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.00718849840255591,
+    "n_without": 1252
+   },
+   "key|door": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.0,
+    "n_without": 1252
+   },
+   "goal|door": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.00718849840255591,
+    "n_without": 1252
+   },
+   "key|goal": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.0,
+    "n_without": 1252
+   },
+   "door|goal": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.0,
+    "n_without": 1252
+   }
+  },
+  "random:z1": {
+   "door|key": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.0,
+    "n_without": 1249
+   },
+   "goal|key": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.0016012810248198558,
+    "n_without": 1249
+   },
+   "key|door": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.0,
+    "n_without": 1249
+   },
+   "goal|door": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.0016012810248198558,
+    "n_without": 1249
+   },
+   "key|goal": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.0,
+    "n_without": 1249
+   },
+   "door|goal": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.0,
+    "n_without": 1249
+   }
+  },
+  "random:z2": {
+   "door|key": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.0,
+    "n_without": 1246
+   },
+   "goal|key": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.0,
+    "n_without": 1246
+   },
+   "key|door": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.0,
+    "n_without": 1246
+   },
+   "goal|door": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.0,
+    "n_without": 1246
+   },
+   "key|goal": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.0,
+    "n_without": 1246
+   },
+   "door|goal": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.0,
+    "n_without": 1246
+   }
+  },
+  "random:z3": {
+   "door|key": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.0,
+    "n_without": 1244
+   },
+   "goal|key": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.0008038585209003215,
+    "n_without": 1244
+   },
+   "key|door": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.0,
+    "n_without": 1244
+   },
+   "goal|door": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.0008038585209003215,
+    "n_without": 1244
+   },
+   "key|goal": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.0,
+    "n_without": 1244
+   },
+   "door|goal": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.0,
+    "n_without": 1244
+   }
+  }
+ },
+ "verdicts": []
+}

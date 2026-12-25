@@ -1,0 +1,14 @@
+# DIAYN for DoorKey: the discriminator also sees key and door planes, so
+# "holding the key" and "door open" are distinguishable states.
+n_skills: 4
+lr: 3.0e-4
+buffer_size: 10000
+batch_size: 256
+grad_steps: 16
+reward_clip_low: -10.0
+done_threshold: 0.9
+done_patience: 2
+disc_input: objects
+ppo:
+  ent_coef: 0.005   # more exploration: pickup/toggle must be tried at the right cell
+  normalize_rewards: true

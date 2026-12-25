@@ -1,0 +1,5 @@
+# High-level controller (PPO over frozen skills). Overrides configs/ppo.yaml.
+num_envs: 16
+n_steps: 32          # decisions per env per rollout (each decision is k_max >= tau >= 1 env steps)
+anneal_lr: false     # budget is in env steps, not iterations
+ent_coef: 0.01

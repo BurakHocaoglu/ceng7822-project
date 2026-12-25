@@ -1,0 +1,9 @@
+# FourRooms with a fixed start cell, as in the DIAYN paper's setups.
+# With random starts, a per-state DIAYN discriminator stayed at chance (fresh
+# accuracy ~0.25) after 300k steps; with this start it reached ~0.5.
+env_id: MiniGrid-FourRooms-v0
+pretrain_T: 50
+downstream_max_steps: null
+actions: [0, 1, 2]          # left, right, forward
+kwargs:
+  agent_pos: [4, 4]         # centre of the top-left room

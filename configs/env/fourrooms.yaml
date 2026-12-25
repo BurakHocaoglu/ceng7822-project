@@ -1,0 +1,4 @@
+env_id: MiniGrid-FourRooms-v0
+pretrain_T: 50
+downstream_max_steps: null   # env default (100)
+actions: [0, 1, 2]          # left, right, forward; null = all 7

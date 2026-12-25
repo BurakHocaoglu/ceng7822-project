@@ -1,0 +1,4 @@
+env_id: MiniGrid-MultiRoom-N6-v0
+pretrain_T: null             # evaluation only
+downstream_max_steps: null
+actions: [0, 1, 2, 5]          # left, right, forward, toggle (doors); null = all 7

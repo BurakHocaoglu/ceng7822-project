@@ -1,0 +1,675 @@
+{
+ "skills": [
+  "random:z0",
+  "random:z1",
+  "random:z2",
+  "random:z3",
+  "script:get_key",
+  "script:open_door",
+  "script:go_goal"
+ ],
+ "env": "doorkey8",
+ "episodes": 60,
+ "can_follow": [
+  [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.05,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.1667,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.2167,
+   0.0167
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0167,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   1.0,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0
+  ]
+ ],
+ "can_follow_alone": [
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  1.0,
+  0.0,
+  0.0
+ ],
+ "has_success": [
+  false,
+  false,
+  false,
+  false,
+  true,
+  true,
+  true
+ ],
+ "gain_after": {
+  "key": [
+   [
+    0.0667,
+    0.1333,
+    0.1167,
+    0.0167,
+    0.9167,
+    0.0,
+    0.0
+   ],
+   [
+    0.05,
+    0.0333,
+    0.05,
+    0.05,
+    0.85,
+    0.0,
+    0.0
+   ],
+   [
+    0.0333,
+    0.0667,
+    0.0667,
+    0.0167,
+    0.7833,
+    0.0,
+    0.0
+   ],
+   [
+    0.0667,
+    0.1667,
+    0.15,
+    0.0167,
+    0.95,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0667,
+    0.0667,
+    0.0667,
+    0.0167,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0833,
+    0.2333,
+    0.05,
+    0.0167,
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "door": [
+   [
+    0.0,
+    0.0167,
+    0.0167,
+    0.0,
+    0.0,
+    0.05,
+    0.0
+   ],
+   [
+    0.0,
+    0.0167,
+    0.0167,
+    0.0,
+    0.0,
+    0.15,
+    0.0
+   ],
+   [
+    0.0,
+    0.0167,
+    0.0,
+    0.0167,
+    0.0,
+    0.2167,
+    0.0
+   ],
+   [
+    0.0,
+    0.0167,
+    0.0,
+    0.0,
+    0.0,
+    0.0167,
+    0.0
+   ],
+   [
+    0.0167,
+    0.0,
+    0.0167,
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0167,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0167,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "goal": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0167
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  ]
+ },
+ "gain_alone": {
+  "key": [
+   0.1,
+   0.2,
+   0.2,
+   0.05,
+   1.0,
+   0.0,
+   0.0
+  ],
+  "door": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "goal": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "runs_after": [
+  [
+   60,
+   60,
+   60,
+   60,
+   60,
+   60,
+   60
+  ],
+  [
+   60,
+   60,
+   60,
+   60,
+   60,
+   60,
+   60
+  ],
+  [
+   60,
+   60,
+   60,
+   60,
+   60,
+   60,
+   60
+  ],
+  [
+   60,
+   60,
+   60,
+   60,
+   60,
+   60,
+   60
+  ],
+  [
+   60,
+   60,
+   60,
+   60,
+   60,
+   60,
+   60
+  ],
+  [
+   60,
+   60,
+   60,
+   60,
+   60,
+   60,
+   60
+  ],
+  [
+   60,
+   60,
+   60,
+   60,
+   60,
+   60,
+   60
+  ]
+ ],
+ "conditional": {
+  "random:z0": {
+   "door|key": {
+    "with": 0.008605851979345954,
+    "n_with": 1162,
+    "without": 0.0,
+    "n_without": 2258
+   },
+   "goal|key": {
+    "with": 0.0,
+    "n_with": 1162,
+    "without": 0.0,
+    "n_without": 2258
+   },
+   "key|door": {
+    "with": 0.0,
+    "n_with": 96,
+    "without": 0.028580024067388687,
+    "n_without": 3324
+   },
+   "goal|door": {
+    "with": 0.0,
+    "n_with": 96,
+    "without": 0.0,
+    "n_without": 3324
+   },
+   "key|goal": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.027777777777777776,
+    "n_without": 3420
+   },
+   "door|goal": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.0029239766081871343,
+    "n_without": 3420
+   }
+  },
+  "random:z1": {
+   "door|key": {
+    "with": 0.020887728459530026,
+    "n_with": 1149,
+    "without": 0.002201673271686482,
+    "n_without": 2271
+   },
+   "goal|key": {
+    "with": 0.0,
+    "n_with": 1149,
+    "without": 0.0,
+    "n_without": 2271
+   },
+   "key|door": {
+    "with": 0.0,
+    "n_with": 98,
+    "without": 0.0638169777242625,
+    "n_without": 3322
+   },
+   "goal|door": {
+    "with": 0.0,
+    "n_with": 98,
+    "without": 0.0,
+    "n_without": 3322
+   },
+   "key|goal": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.06198830409356725,
+    "n_without": 3420
+   },
+   "door|goal": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.00847953216374269,
+    "n_without": 3420
+   }
+  },
+  "random:z2": {
+   "door|key": {
+    "with": 0.01288659793814433,
+    "n_with": 1164,
+    "without": 0.0026595744680851063,
+    "n_without": 2256
+   },
+   "goal|key": {
+    "with": 0.0,
+    "n_with": 1164,
+    "without": 0.0,
+    "n_without": 2256
+   },
+   "key|door": {
+    "with": 0.0,
+    "n_with": 94,
+    "without": 0.07396271797955502,
+    "n_without": 3326
+   },
+   "goal|door": {
+    "with": 0.0,
+    "n_with": 94,
+    "without": 0.0,
+    "n_without": 3326
+   },
+   "key|goal": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.07192982456140351,
+    "n_without": 3420
+   },
+   "door|goal": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.0061403508771929825,
+    "n_without": 3420
+   }
+  },
+  "random:z3": {
+   "door|key": {
+    "with": 0.0035087719298245615,
+    "n_with": 1140,
+    "without": 0.0,
+    "n_without": 2280
+   },
+   "goal|key": {
+    "with": 0.0,
+    "n_with": 1140,
+    "without": 0.0,
+    "n_without": 2280
+   },
+   "key|door": {
+    "with": 0.0,
+    "n_with": 97,
+    "without": 0.01865783930183569,
+    "n_without": 3323
+   },
+   "goal|door": {
+    "with": 0.0,
+    "n_with": 97,
+    "without": 0.0,
+    "n_without": 3323
+   },
+   "key|goal": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.018128654970760234,
+    "n_without": 3420
+   },
+   "door|goal": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.0011695906432748538,
+    "n_without": 3420
+   }
+  },
+  "script:get_key": {
+   "door|key": {
+    "with": 0.0,
+    "n_with": 1149,
+    "without": 0.0,
+    "n_without": 2270
+   },
+   "goal|key": {
+    "with": 0.0,
+    "n_with": 1149,
+    "without": 0.0,
+    "n_without": 2270
+   },
+   "key|door": {
+    "with": 0.0,
+    "n_with": 102,
+    "without": 0.6843533313234851,
+    "n_without": 3317
+   },
+   "goal|door": {
+    "with": 0.0,
+    "n_with": 102,
+    "without": 0.0,
+    "n_without": 3317
+   },
+   "key|goal": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.6639368236326412,
+    "n_without": 3419
+   },
+   "door|goal": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.0,
+    "n_without": 3419
+   }
+  },
+  "script:open_door": {
+   "door|key": {
+    "with": 0.9144338807260155,
+    "n_with": 1157,
+    "without": 0.0,
+    "n_without": 2262
+   },
+   "goal|key": {
+    "with": 0.0,
+    "n_with": 1157,
+    "without": 0.0,
+    "n_without": 2262
+   },
+   "key|door": {
+    "with": 0.0,
+    "n_with": 99,
+    "without": 0.0,
+    "n_without": 3320
+   },
+   "goal|door": {
+    "with": 0.0,
+    "n_with": 99,
+    "without": 0.0,
+    "n_without": 3320
+   },
+   "key|goal": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.0,
+    "n_without": 3419
+   },
+   "door|goal": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.30944720678560983,
+    "n_without": 3419
+   }
+  },
+  "script:go_goal": {
+   "door|key": {
+    "with": 0.0,
+    "n_with": 1132,
+    "without": 0.0,
+    "n_without": 2287
+   },
+   "goal|key": {
+    "with": 0.08303886925795052,
+    "n_with": 1132,
+    "without": 0.0,
+    "n_without": 2287
+   },
+   "key|door": {
+    "with": 0.0,
+    "n_with": 95,
+    "without": 0.0,
+    "n_without": 3324
+   },
+   "goal|door": {
+    "with": 0.9894736842105263,
+    "n_with": 95,
+    "without": 0.0,
+    "n_without": 3324
+   },
+   "key|goal": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.0,
+    "n_without": 3419
+   },
+   "door|goal": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.0,
+    "n_without": 3419
+   }
+  }
+ },
+ "verdicts": [
+  {
+   "skill": "script:open_door",
+   "prerequisite": "key",
+   "effect": "door",
+   "p_with": 0.9144338807260155,
+   "p_without": 0.0,
+   "n_with": 1157,
+   "n_without": 2262
+  },
+  {
+   "skill": "script:go_goal",
+   "prerequisite": "door",
+   "effect": "goal",
+   "p_with": 0.9894736842105263,
+   "p_without": 0.0,
+   "n_with": 95,
+   "n_without": 3324
+  }
+ ]
+}

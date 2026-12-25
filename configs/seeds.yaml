@@ -1,0 +1,5 @@
+# Fixed BEFORE any run. Never change after results exist.
+# Layout seeds are passed to env.reset(seed=...); SeedRange enforces the ranges.
+train_layout_seeds: [0, 10000]        # pretraining and high-level training
+eval_layout_seeds: [100000, 101000]   # every reported number
+run_seeds: [0, 1, 2, 3, 4]            # network init / sampling seeds

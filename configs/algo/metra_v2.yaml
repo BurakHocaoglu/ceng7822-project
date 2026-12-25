@@ -1,0 +1,18 @@
+# METRA retry for the 22 Dec check. The first run (configs/algo/metra.yaml) stalled:
+# phi_obj ~0.02/step after 2M steps, constraint never active, entropy collapsed to 0.1.
+# Changes: no reward normalization (dividing a ~0.02 reward by its tiny std amplified
+# noise and made the policy commit early), 10x phi/lambda learning rate, more entropy.
+# Pass/fail: phi_obj > 0.2 and cells_visited above DIAYN's (30-55) by 1.5M steps.
+n_skills: 4
+lr: 1.0e-3
+eps: 1.0e-3
+lambda_init: 30.0
+buffer_size: 100000
+batch_size: 256
+grad_steps: 50
+stall_window: 3
+stall_threshold: 0.1
+success_frac: 0.5
+ppo:
+  ent_coef: 0.005
+  normalize_rewards: false

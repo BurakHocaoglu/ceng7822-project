@@ -1,0 +1,4 @@
+env_id: MiniGrid-Empty-8x8-v0
+pretrain_T: 30
+downstream_max_steps: null   # env default
+actions: [0, 1, 2]          # left, right, forward; null = all 7

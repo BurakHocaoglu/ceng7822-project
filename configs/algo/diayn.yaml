@@ -1,0 +1,13 @@
+n_skills: 4
+lr: 3.0e-4
+buffer_size: 10000   # 50k let q memorize layouts (buffer acc 0.8, fresh 0.3)
+batch_size: 256
+grad_steps: 16
+reward_clip_low: -10.0
+done_threshold: 0.9
+done_patience: 2
+disc_input: position   # position | agent | full  ('full' memorized FourRooms layouts)
+# PPO overrides for skill pretraining
+ppo:
+  ent_coef: 0.001   # 0.01-0.02 kept the policy near-uniform in week-1 probes
+  normalize_rewards: true

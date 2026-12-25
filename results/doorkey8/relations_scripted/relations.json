@@ -1,0 +1,259 @@
+{
+ "skills": [
+  "script:get_key",
+  "script:open_door",
+  "script:go_goal"
+ ],
+ "env": "doorkey8",
+ "episodes": 60,
+ "can_follow": [
+  [
+   1.0,
+   1.0,
+   0.0
+  ],
+  [
+   1.0,
+   0.0,
+   0.0
+  ],
+  [
+   1.0,
+   0.0,
+   0.0
+  ]
+ ],
+ "can_follow_alone": [
+  1.0,
+  0.0,
+  0.0
+ ],
+ "has_success": [
+  true,
+  true,
+  true
+ ],
+ "gain_after": {
+  "key": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "door": [
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "goal": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ]
+ },
+ "gain_alone": {
+  "key": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "door": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "goal": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "runs_after": [
+  [
+   60,
+   60,
+   60
+  ],
+  [
+   60,
+   60,
+   60
+  ],
+  [
+   60,
+   60,
+   60
+  ]
+ ],
+ "conditional": {
+  "script:get_key": {
+   "door|key": {
+    "with": 0.0,
+    "n_with": 360,
+    "without": 0.0,
+    "n_without": 420
+   },
+   "goal|key": {
+    "with": 0.0,
+    "n_with": 360,
+    "without": 0.0,
+    "n_without": 420
+   },
+   "key|door": {
+    "with": 0.0,
+    "n_with": 60,
+    "without": 0.5833333333333334,
+    "n_without": 720
+   },
+   "goal|door": {
+    "with": 0.0,
+    "n_with": 60,
+    "without": 0.0,
+    "n_without": 720
+   },
+   "key|goal": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.5384615384615384,
+    "n_without": 780
+   },
+   "door|goal": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.0,
+    "n_without": 780
+   }
+  },
+  "script:open_door": {
+   "door|key": {
+    "with": 0.8333333333333334,
+    "n_with": 360,
+    "without": 0.0,
+    "n_without": 420
+   },
+   "goal|key": {
+    "with": 0.0,
+    "n_with": 360,
+    "without": 0.0,
+    "n_without": 420
+   },
+   "key|door": {
+    "with": 0.0,
+    "n_with": 60,
+    "without": 0.0,
+    "n_without": 720
+   },
+   "goal|door": {
+    "with": 0.0,
+    "n_with": 60,
+    "without": 0.0,
+    "n_without": 720
+   },
+   "key|goal": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.0,
+    "n_without": 780
+   },
+   "door|goal": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.38461538461538464,
+    "n_without": 780
+   }
+  },
+  "script:go_goal": {
+   "door|key": {
+    "with": 0.0,
+    "n_with": 360,
+    "without": 0.0,
+    "n_without": 420
+   },
+   "goal|key": {
+    "with": 0.16666666666666666,
+    "n_with": 360,
+    "without": 0.0,
+    "n_without": 420
+   },
+   "key|door": {
+    "with": 0.0,
+    "n_with": 60,
+    "without": 0.0,
+    "n_without": 720
+   },
+   "goal|door": {
+    "with": 1.0,
+    "n_with": 60,
+    "without": 0.0,
+    "n_without": 720
+   },
+   "key|goal": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.0,
+    "n_without": 780
+   },
+   "door|goal": {
+    "with": NaN,
+    "n_with": 0,
+    "without": 0.0,
+    "n_without": 780
+   }
+  }
+ },
+ "verdicts": [
+  {
+   "skill": "script:open_door",
+   "prerequisite": "key",
+   "effect": "door",
+   "p_with": 0.8333333333333334,
+   "p_without": 0.0,
+   "n_with": 360,
+   "n_without": 420
+  },
+  {
+   "skill": "script:go_goal",
+   "prerequisite": "door",
+   "effect": "goal",
+   "p_with": 1.0,
+   "p_without": 0.0,
+   "n_with": 60,
+   "n_without": 720
+  }
+ ]
+}

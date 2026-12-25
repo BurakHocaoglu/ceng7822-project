@@ -1,0 +1,32 @@
+[project]
+name = "skillcomp"
+version = "0.1.0"
+description = "Unsupervised skill discovery (DIAYN, METRA) and skill composition on MiniGrid"
+requires-python = ">=3.11"
+dependencies = [
+  "minigrid==3.3.0",
+  "gymnasium>=1.0",
+  "torch>=2.2",
+  "numpy",
+  "scipy",
+  "pyyaml",
+  "tensorboard",
+  "matplotlib",
+  "pillow",
+  "rliable",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: long-running training checks"]
+addopts = "-m 'not slow'"
